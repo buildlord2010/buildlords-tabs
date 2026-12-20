@@ -57,7 +57,7 @@ public final class BuildLordsTabs implements ModInitializer {
 		List<Def> blocks = Defs.blockHeads(data);
 		List<Def> letters = Defs.letterHeads(data);
 
-		registerTab("banners", "BuildLord's: Sancak Harfleri", () -> new ItemStack(Items.WHITE_BANNER), banners);
+		registerTab("banners", "BuildLord's: Sancak Harfleri", () -> new ItemStack(Items.WHITE_WOOL), banners);
 		registerTab("blocks", "BuildLord's: Mini Bloklar", () -> new ItemStack(Items.GRASS_BLOCK), blocks);
 		registerTab("letters", "BuildLord's: Harf Kafaları", () -> new ItemStack(Items.NAME_TAG), letters);
 
